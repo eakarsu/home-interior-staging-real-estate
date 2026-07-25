@@ -1,5 +1,211 @@
 [
   {
+    "name": "Accept",
+    "canonicalKey": "accept",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/handoffs/:id/accept"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:67",
+        "route": "/handoffs/:id/accept",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Access Operations",
+    "canonicalKey": "access operation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AccessOperations"
+    ],
+    "sourceProjects": [
+      "kastle"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "kastle",
+        "path": "frontend/src/pages/AccessOperations.jsx",
+        "route": "/AccessOperations",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Activate",
+    "canonicalKey": "activate",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/activate"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/integrations.js:226",
+        "route": "/:id/activate",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/users.js:129",
+        "route": "/:id/activate",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Activities",
+    "canonicalKey": "activity",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/activities",
+      "/activities"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/dashboard.js:64",
+        "route": "/activities",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/leads.js:212",
+        "route": "/:id/activities",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/leads.js:244",
+        "route": "/:id/activities",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Agent Id",
+    "canonicalKey": "agent id",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/agents/:agentId"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/teams.js:141",
+        "route": "/:id/agents/:agentId",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Agents",
+    "canonicalKey": "agent",
+    "aliases": [
+      "Agent Detail",
+      "Agents List"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:id/agents",
+      "/team/AgentDetail",
+      "/team/AgentsList",
+      "agents"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/pages/team/AgentDetail.jsx",
+        "route": "/team/AgentDetail",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/teams.js:118",
+        "route": "/:id/agents",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/App.jsx:138",
+        "route": "agents",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/pages/team/AgentsList.jsx",
+        "route": "/team/AgentsList",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "AI Advise",
     "canonicalKey": "advise ai",
     "aliases": [],
@@ -187,8 +393,7 @@
       "page"
     ],
     "routes": [
-      "/ai/AIHub",
-      "ai-hub"
+      "/ai/AIHub"
     ],
     "sourceProjects": [
       "realEstateAgency"
@@ -197,13 +402,6 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:192",
-        "route": "ai-hub",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
@@ -218,18 +416,15 @@
     "canonicalKey": "ai insight",
     "aliases": [],
     "kinds": [
-      "api",
-      "page"
+      "api"
     ],
     "routes": [
       "/:id/ai-insights",
-      "/AIInsights",
       "/ai-insights"
     ],
     "sourceProjects": [
       "AIHOACommunityAssociationManager",
-      "AIPropertyValuationAgent",
-      "kastle"
+      "AIPropertyValuationAgent"
     ],
     "consolidatedFromApps": [
       "real-estate-property/coworking-space-manager",
@@ -249,13 +444,6 @@
         "path": "server/routes/marketAnalysis.js:74",
         "route": "/:id/ai-insights",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/AIInsights.jsx",
-        "route": "/AIInsights",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
   },
@@ -267,8 +455,7 @@
       "page"
     ],
     "routes": [
-      "/ai/AILegalTools",
-      "ai-legal-tools"
+      "/ai/AILegalTools"
     ],
     "sourceProjects": [
       "realEstateAgency"
@@ -277,13 +464,6 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:193",
-        "route": "ai-legal-tools",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
@@ -321,14 +501,13 @@
   },
   {
     "name": "AI Sales Intelligence",
-    "canonicalKey": "ai intelligence sales",
+    "canonicalKey": "ai intelligence sale",
     "aliases": [],
     "kinds": [
       "page"
     ],
     "routes": [
-      "/ai/AISalesIntelligence",
-      "ai-sales-intelligence"
+      "/ai/AISalesIntelligence"
     ],
     "sourceProjects": [
       "realEstateAgency"
@@ -337,13 +516,6 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:194",
-        "route": "ai-sales-intelligence",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
@@ -380,40 +552,14 @@
     ]
   },
   {
-    "name": "Access Pattern Analysis",
-    "canonicalKey": "access analysis pattern",
+    "name": "Allow Test Provider",
+    "canonicalKey": "allow provider test",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/api/ai/access-pattern-analysis"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:740",
-        "route": "/api/ai/access-pattern-analysis",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Activate",
-    "canonicalKey": "activate",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/activate"
+      "allowTestProvider"
     ],
     "sourceProjects": [
       "realEstateAgency"
@@ -425,172 +571,8 @@
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/integrations.js:226",
-        "route": "/:id/activate",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/users.js:129",
-        "route": "/:id/activate",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Activities",
-    "canonicalKey": "activity",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/activities",
-      "/activities"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/dashboard.js:64",
-        "route": "/activities",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/leads.js:212",
-        "route": "/:id/activities",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/leads.js:244",
-        "route": "/:id/activities",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Agent Id",
-    "canonicalKey": "agent id",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/agents/:agentId"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/teams.js:141",
-        "route": "/:id/agents/:agentId",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Agents",
-    "canonicalKey": "agent",
-    "aliases": [
-      "Agent Detail",
-      "Agents List"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/:id/agents",
-      "/team/AgentDetail",
-      "/team/AgentsList",
-      "agents"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/pages/team/AgentDetail.jsx",
-        "route": "/team/AgentDetail",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/teams.js:118",
-        "route": "/:id/agents",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:160",
-        "route": "agents",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/pages/team/AgentsList.jsx",
-        "route": "/team/AgentsList",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Analytics",
-    "canonicalKey": "analytic",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/analytics",
-      "analytics"
-    ],
-    "sourceProjects": [
-      "AICoworkingSpaceManager",
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/coworking-space-manager",
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AICoworkingSpaceManager",
-        "path": "frontend/src/App.jsx:53",
-        "route": "analytics",
-        "originApp": "real-estate-property/coworking-space-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/App.jsx:160",
-        "route": "/analytics",
+        "path": "backend/src/routes/workflow.js:92",
+        "route": "allowTestProvider",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -618,7 +600,7 @@
       {
         "kind": "api",
         "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:1433",
+        "path": "backend/server.js:1428",
         "route": "/api/ai/analyze",
         "originApp": "real-estate-property/coworking-space-manager"
       },
@@ -627,32 +609,6 @@
         "sourceProject": "AIHomeInteriorStagingRealEstate",
         "path": "server/routes/mlsCompAnalyzer.js:29",
         "route": "/analyze",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Anomaly Detection",
-    "canonicalKey": "anomaly detection",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/anomaly-detection"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:605",
-        "route": "/api/ai/anomaly-detection",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -749,6 +705,75 @@
     ]
   },
   {
+    "name": "Assess",
+    "canonicalKey": "assess",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/assess"
+    ],
+    "sourceProjects": [
+      "AIHOACommunityAssociationManager",
+      "AIHomeInteriorStagingRealEstate",
+      "AIPropertyValuationAgent"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "server/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "server/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPropertyValuationAgent",
+        "path": "server/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Attempts",
+    "canonicalKey": "attempt",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/access/attempts"
+    ],
+    "sourceProjects": [
+      "kastle"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:222",
+        "route": "/api/access/attempts",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "Attendees",
     "canonicalKey": "attendee",
     "aliases": [],
@@ -805,32 +830,6 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/gap-features.js:115",
         "route": "/gap-features/_audit",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Audit Pdf",
-    "canonicalKey": "audit pdf",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/audit-pdf"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/customViews.js:100",
-        "route": "/audit-pdf",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -1005,32 +1004,6 @@
         "sourceProject": "AIHomeInteriorStagingRealEstate",
         "path": "client/src/pages/Dashboard.jsx:50",
         "route": "/ai/budget-estimator",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Buffers",
-    "canonicalKey": "buffer",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/buffers"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/telemetryIngest.js:53",
-        "route": "/buffers",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -1249,32 +1222,6 @@
     ]
   },
   {
-    "name": "CRM Sync",
-    "canonicalKey": "crm sync",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/crm-sync"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:223",
-        "route": "/gap/crm-sync",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Calculate",
     "canonicalKey": "calculate",
     "aliases": [],
@@ -1327,10 +1274,10 @@
     ]
   },
   {
-    "name": "Campaigns",
+    "name": "Campaigns List",
     "canonicalKey": "campaign",
     "aliases": [
-      "Campaigns List"
+      "Campaigns"
     ],
     "kinds": [
       "page"
@@ -1349,7 +1296,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:165",
+        "path": "frontend/src/App.jsx:143",
         "route": "campaigns",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -1363,27 +1310,73 @@
     ]
   },
   {
-    "name": "Cancel",
-    "canonicalKey": "cancel",
+    "name": "Cases",
+    "canonicalKey": "case",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/api/firmware/updates/:id/cancel"
+      "/cases"
     ],
     "sourceProjects": [
-      "kastle"
+      "AIHOACommunityAssociationManager",
+      "AIHomeInteriorStagingRealEstate",
+      "AIPropertyValuationAgent",
+      "AISelfStorageFacilityManager"
     ],
     "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:334",
-        "route": "/api/firmware/updates/:id/cancel",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "server/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISelfStorageFacilityManager",
+        "path": "server/routes/facilitySecurityWorkflow.js:7",
+        "route": "/cases",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "server/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPropertyValuationAgent",
+        "path": "server/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPropertyValuationAgent",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -1897,58 +1890,6 @@
     ]
   },
   {
-    "name": "Closing Workflow",
-    "canonicalKey": "closing workflow",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/closing-workflow"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:222",
-        "route": "/gap/closing-workflow",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Cluster",
-    "canonicalKey": "cluster",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/cluster"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/socTriage.js:36",
-        "route": "/cluster",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Color Palette",
     "canonicalKey": "color palette",
     "aliases": [],
@@ -2022,58 +1963,6 @@
     ]
   },
   {
-    "name": "Command",
-    "canonicalKey": "command",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/devices/:id/command"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:220",
-        "route": "/api/devices/:id/command",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Commission Forecasting",
-    "canonicalKey": "commission forecasting",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/commission-forecasting"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:225",
-        "route": "/gap/commission-forecasting",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Commissions",
     "canonicalKey": "commission",
     "aliases": [],
@@ -2093,7 +1982,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:185",
+        "path": "frontend/src/App.jsx:163",
         "route": "commissions",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
@@ -2101,7 +1990,7 @@
   },
   {
     "name": "Commissions Report",
-    "canonicalKey": "commissions report",
+    "canonicalKey": "commission report",
     "aliases": [],
     "kinds": [
       "page"
@@ -2121,32 +2010,6 @@
         "sourceProject": "realEstateAgency",
         "path": "frontend/src/pages/reports/CommissionsReport.jsx",
         "route": "/reports/CommissionsReport",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Comp Analysis",
-    "canonicalKey": "analysis comp",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/comp-analysis"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:218",
-        "route": "/gap/comp-analysis",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -2174,7 +2037,7 @@
       {
         "kind": "api",
         "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:2870",
+        "path": "backend/server.js:2865",
         "route": "/api/floor-plans/comparable-analysis",
         "originApp": "real-estate-property/coworking-space-manager"
       },
@@ -2183,32 +2046,6 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/ai.js:3590",
         "route": "/comparable-analysis",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Comparison",
-    "canonicalKey": "comparison",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/analytics/comparison"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:433",
-        "route": "/api/analytics/comparison",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -2292,42 +2129,14 @@
     ]
   },
   {
-    "name": "Compliance",
-    "canonicalKey": "compliance",
+    "name": "Compliance Checker",
+    "canonicalKey": "checker compliance",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/api/firmware/compliance"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:257",
-        "route": "/api/firmware/compliance",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Compliance Checker",
-    "canonicalKey": "checker compliance",
-    "aliases": [],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/compliance-checker",
-      "/gap/compliance-checker"
+      "/compliance-checker"
     ],
     "sourceProjects": [
       "realEstateAgency"
@@ -2342,28 +2151,21 @@
         "path": "backend/src/routes/ai.js:3623",
         "route": "/compliance-checker",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:219",
-        "route": "/gap/compliance-checker",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
   },
   {
-    "name": "Compliance Report",
-    "canonicalKey": "compliance report",
+    "name": "Connection Name",
+    "canonicalKey": "connection name",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/api/ai/compliance-report"
+      "/webhooks/:connectionName"
     ],
     "sourceProjects": [
-      "kastle"
+      "realEstateAgency"
     ],
     "consolidatedFromApps": [
       "real-estate-property/home-interior-staging-real-estate"
@@ -2371,9 +2173,106 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:673",
-        "route": "/api/ai/compliance-report",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:20",
+        "route": "/webhooks/:connectionName",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Connections",
+    "canonicalKey": "connection",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/connections"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:34",
+        "route": "/connections",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:39",
+        "route": "/connections",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Connector Failures",
+    "canonicalKey": "connector failure",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/connector-failures"
+    ],
+    "sourceProjects": [
+      "AIHOACommunityAssociationManager",
+      "AIHomeInteriorStagingRealEstate",
+      "AIPropertyValuationAgent"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPropertyValuationAgent",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPropertyValuationAgent",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -2400,6 +2299,39 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/ai.js:1683",
         "route": "/contract-analyzer",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Credentials",
+    "canonicalKey": "credential",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/credentials"
+    ],
+    "sourceProjects": [
+      "kastle"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:265",
+        "route": "/api/credentials",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:270",
+        "route": "/api/credentials",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -2673,8 +2605,7 @@
       "/DetailPage"
     ],
     "sourceProjects": [
-      "AIHomeInteriorStagingRealEstate",
-      "kastle"
+      "AIHomeInteriorStagingRealEstate"
     ],
     "consolidatedFromApps": [
       "real-estate-property/home-interior-staging-real-estate"
@@ -2685,273 +2616,6 @@
         "sourceProject": "AIHomeInteriorStagingRealEstate",
         "path": "client/src/pages/DetailPage.jsx",
         "route": "/DetailPage",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/DetailPage.jsx",
-        "route": "/DetailPage",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Device Analytics",
-    "canonicalKey": "analytic device",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/DeviceAnalytics"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/DeviceAnalytics.jsx",
-        "route": "/DeviceAnalytics",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Device Copilot",
-    "canonicalKey": "copilot device",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/device-copilot"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:823",
-        "route": "/api/ai/device-copilot",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Device Event",
-    "canonicalKey": "device event",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/webhooks/device-event"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:933",
-        "route": "/api/webhooks/device-event",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Device Health Advisor",
-    "canonicalKey": "advisor device health",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/device-health-advisor"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:770",
-        "route": "/api/ai/device-health-advisor",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Device Registry",
-    "canonicalKey": "device registry",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/DeviceRegistry"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/DeviceRegistry.jsx",
-        "route": "/DeviceRegistry",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Device Status",
-    "canonicalKey": "device status",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/firmware/device-status"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:277",
-        "route": "/api/firmware/device-status",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Devices",
-    "canonicalKey": "device",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/devices"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/App.jsx:157",
-        "route": "/devices",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Devices At Risk",
-    "canonicalKey": "at devices risk",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/devices-at-risk"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/firmwareCVE.js:46",
-        "route": "/devices-at-risk",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Documents List",
-    "canonicalKey": "documents",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/documents/DocumentsList"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/pages/documents/DocumentsList.jsx",
-        "route": "/documents/DocumentsList",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Door Heatmap",
-    "canonicalKey": "door heatmap",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/door-heatmap"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/customViews.js:54",
-        "route": "/door-heatmap",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -3016,32 +2680,6 @@
     ]
   },
   {
-    "name": "Dual Agency Check",
-    "canonicalKey": "agency check dual",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/dual-agency-check"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:221",
-        "route": "/gap/dual-agency-check",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Edit",
     "canonicalKey": "edit",
     "aliases": [],
@@ -3064,55 +2702,72 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:145",
+        "path": "frontend/src/App.jsx:123",
         "route": "leads/:id/edit",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:151",
+        "path": "frontend/src/App.jsx:129",
         "route": "properties/:id/edit",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:157",
+        "path": "frontend/src/App.jsx:135",
         "route": "transactions/:id/edit",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:167",
+        "path": "frontend/src/App.jsx:145",
         "route": "campaigns/:id/edit",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
   },
   {
-    "name": "Esign Workflow",
-    "canonicalKey": "esign workflow",
+    "name": "Evidence",
+    "canonicalKey": "evidence",
     "aliases": [],
     "kinds": [
-      "page"
+      "api"
     ],
     "routes": [
-      "/gap/esign-workflow"
+      "/cases/:id/evidence"
     ],
     "sourceProjects": [
-      "realEstateAgency"
+      "AIHOACommunityAssociationManager",
+      "AIHomeInteriorStagingRealEstate",
+      "AIPropertyValuationAgent"
     ],
     "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:220",
-        "route": "/gap/esign-workflow",
+        "kind": "api",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPropertyValuationAgent",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -3164,7 +2819,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:211",
+        "path": "frontend/src/App.jsx:181",
         "route": "favorites",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -3185,15 +2840,25 @@
       "api"
     ],
     "routes": [
-      "/:id/feedback"
+      "/:id/feedback",
+      "/cases/:id/feedback"
     ],
     "sourceProjects": [
+      "AISelfStorageFacilityManager",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AISelfStorageFacilityManager",
+        "path": "server/routes/facilitySecurityWorkflow.js:61",
+        "route": "/cases/:id/feedback",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
@@ -3230,72 +2895,10 @@
     ]
   },
   {
-    "name": "Firmware Management",
-    "canonicalKey": "firmware",
-    "aliases": [
-      "Firmware"
-    ],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/FirmwareManagement",
-      "/firmware"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/App.jsx:158",
-        "route": "/firmware",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/FirmwareManagement.jsx",
-        "route": "/FirmwareManagement",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Firmware Risk Analyzer",
-    "canonicalKey": "analyzer firmware risk",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/firmware-risk-analyzer"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:788",
-        "route": "/api/ai/firmware-risk-analyzer",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Flyers",
+    "name": "Flyers List",
     "canonicalKey": "flyer",
     "aliases": [
-      "Flyers List"
+      "Flyers"
     ],
     "kinds": [
       "page"
@@ -3314,7 +2917,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:170",
+        "path": "frontend/src/App.jsx:148",
         "route": "flyers",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -3375,14 +2978,14 @@
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:168",
+        "path": "backend/src/routes/auth.js:106",
         "route": "/forgot-password",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:125",
+        "path": "frontend/src/App.jsx:103",
         "route": "/forgot-password",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -3463,14 +3066,14 @@
       {
         "kind": "api",
         "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:2273",
+        "path": "backend/server.js:2268",
         "route": "/api/ai/furniture-placement",
         "originApp": "real-estate-property/coworking-space-manager"
       },
       {
         "kind": "api",
         "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:2325",
+        "path": "backend/server.js:2320",
         "route": "/api/furniture-placements",
         "originApp": "real-estate-property/coworking-space-manager"
       },
@@ -3623,43 +3226,6 @@
     ]
   },
   {
-    "name": "Gap CRM Sync Page",
-    "canonicalKey": "crm gap sync",
-    "aliases": [
-      "Gap CRM Sync"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-crm-sync",
-      "/gap/GapCrmSyncPage"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/gap-features.js:87",
-        "route": "/gap-crm-sync",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/pages/gap/GapCrmSyncPage.jsx",
-        "route": "/gap/GapCrmSyncPage",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Gap Closing Workflow Page",
     "canonicalKey": "closing gap workflow",
     "aliases": [
@@ -3803,6 +3369,43 @@
         "sourceProject": "realEstateAgency",
         "path": "frontend/src/pages/gap/GapComplianceCheckerPage.jsx",
         "route": "/gap/GapComplianceCheckerPage",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Gap CRM Sync Page",
+    "canonicalKey": "crm gap sync",
+    "aliases": [
+      "Gap CRM Sync"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/gap-crm-sync",
+      "/gap/GapCrmSyncPage"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/gap-features.js:87",
+        "route": "/gap-crm-sync",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/pages/gap/GapCrmSyncPage.jsx",
+        "route": "/gap/GapCrmSyncPage",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -4210,7 +3813,7 @@
   },
   {
     "name": "Gap No Notifications 0 References",
-    "canonicalKey": "0 gap no notifications reference",
+    "canonicalKey": "0 gap no notification reference",
     "aliases": [],
     "kinds": [
       "page"
@@ -4525,145 +4128,14 @@
     ]
   },
   {
-    "name": "Health Heartbeat",
-    "canonicalKey": "health heartbeat",
+    "name": "Handoffs",
+    "canonicalKey": "handoff",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/api/webhooks/health-heartbeat"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:955",
-        "route": "/api/webhooks/health-heartbeat",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Heartbeat",
-    "canonicalKey": "heartbeat",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/devices/heartbeat"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:162",
-        "route": "/api/devices/heartbeat",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Incident Summarizer",
-    "canonicalKey": "incident summarizer",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/incident-summarizer"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:590",
-        "route": "/api/ai/incident-summarizer",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Ingest",
-    "canonicalKey": "ingest",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/ingest"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/telemetryIngest.js:21",
-        "route": "/ingest",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Initiate",
-    "canonicalKey": "initiate",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/firmware/initiate"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:294",
-        "route": "/api/firmware/initiate",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Integrations",
-    "canonicalKey": "integration",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/settings/Integrations",
-      "integrations"
+      "/leads/:id/handoffs"
     ],
     "sourceProjects": [
       "realEstateAgency"
@@ -4673,11 +4145,41 @@
     ],
     "evidence": [
       {
-        "kind": "page",
+        "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:189",
-        "route": "integrations",
+        "path": "backend/src/routes/workflow.js:58",
+        "route": "/leads/:id/handoffs",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Integrations",
+    "canonicalKey": "integration",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:id/integrations",
+      "/settings/Integrations"
+    ],
+    "sourceProjects": [
+      "AIFloorPlanAnalyzer",
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIFloorPlanAnalyzer",
+        "path": "backend/routes/governedDesigns.js:16",
+        "route": "/:id/integrations",
+        "originApp": "real-estate-property/coworking-space-manager"
       },
       {
         "kind": "page",
@@ -4805,7 +4307,7 @@
       {
         "kind": "api",
         "sourceProject": "AICoworkingSpaceManager",
-        "path": "backend/server.js:481",
+        "path": "backend/server.js:482",
         "route": "/api/invoices",
         "originApp": "real-estate-property/coworking-space-manager"
       },
@@ -4835,6 +4337,32 @@
         "sourceProject": "AIHomeInteriorStagingRealEstate",
         "path": "client/src/pages/Dashboard.jsx:11",
         "route": "/invoices",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Journey",
+    "canonicalKey": "journey",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/leads/:id/journey"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:114",
+        "route": "/leads/:id/journey",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -4984,7 +4512,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:142",
+        "path": "frontend/src/App.jsx:120",
         "route": "leads",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -4993,6 +4521,32 @@
         "sourceProject": "realEstateAgency",
         "path": "frontend/src/pages/leads/LeadsList.jsx",
         "route": "/leads/LeadsList",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Lifecycle",
+    "canonicalKey": "lifecycle",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/leads/:id/lifecycle"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:54",
+        "route": "/leads/:id/lifecycle",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -5055,27 +4609,18 @@
       "api"
     ],
     "routes": [
-      "/list",
       "/overdue/list",
       "/templates/list",
       "/today/list",
       "/upcoming/list"
     ],
     "sourceProjects": [
-      "kastle",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/deviceAdapter.js:18",
-        "route": "/list",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
@@ -5317,17 +4862,18 @@
     ]
   },
   {
-    "name": "Map",
-    "canonicalKey": "map",
+    "name": "Live",
+    "canonicalKey": "live",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/api/topology/map"
+      "/api/health/live"
     ],
     "sourceProjects": [
-      "kastle"
+      "kastle",
+      "realEstateAgency"
     ],
     "consolidatedFromApps": [
       "real-estate-property/home-interior-staging-real-estate"
@@ -5336,8 +4882,15 @@
       {
         "kind": "api",
         "sourceProject": "kastle",
-        "path": "backend/server.js:343",
-        "route": "/api/topology/map",
+        "path": "backend/app.js:426",
+        "route": "/api/health/live",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/index.js:39",
+        "route": "/api/health/live",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -5488,7 +5041,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:183",
+        "path": "frontend/src/App.jsx:161",
         "route": "market-reports",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -5528,11 +5081,11 @@
     ]
   },
   {
-    "name": "Messages",
+    "name": "Messages List",
     "canonicalKey": "message",
     "aliases": [
       "Message",
-      "Messages List"
+      "Messages"
     ],
     "kinds": [
       "api",
@@ -5562,7 +5115,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:176",
+        "path": "frontend/src/App.jsx:154",
         "route": "messages",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -5583,10 +5136,10 @@
       "api"
     ],
     "routes": [
-      "/api/analytics/device/:id/metrics"
+      "/metrics"
     ],
     "sourceProjects": [
-      "kastle"
+      "realEstateAgency"
     ],
     "consolidatedFromApps": [
       "real-estate-property/home-interior-staging-real-estate"
@@ -5594,9 +5147,9 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:408",
-        "route": "/api/analytics/device/:id/metrics",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:105",
+        "route": "/metrics",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -5654,58 +5207,6 @@
     ]
   },
   {
-    "name": "Mobile Agent App",
-    "canonicalKey": "agent mobile",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/mobile-agent-app"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:224",
-        "route": "/gap/mobile-agent-app",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Module Page",
-    "canonicalKey": "module page",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ModulePage"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/ModulePage.jsx",
-        "route": "/ModulePage",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Mortgage Calculator",
     "canonicalKey": "calculator mortgage",
     "aliases": [],
@@ -5753,49 +5254,6 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/aiExtras.js:47",
         "route": "/multi-offer-negotiation",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Name",
-    "canonicalKey": "name",
-    "aliases": [],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/api/analytics/property/:name",
-      "/api/topology/property/:name",
-      "/module/:name"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:376",
-        "route": "/api/topology/property/:name",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:422",
-        "route": "/api/analytics/property/:name",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/App.jsx:153",
-        "route": "/module/:name",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -5903,84 +5361,6 @@
     ]
   },
   {
-    "name": "Network Health Diagnostics",
-    "canonicalKey": "diagnostic health network",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/network-health-diagnostics"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:806",
-        "route": "/api/ai/network-health-diagnostics",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Network Scan",
-    "canonicalKey": "network scan",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/devices/network-scan"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:197",
-        "route": "/api/devices/network-scan",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Network Topology",
-    "canonicalKey": "network topology",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/NetworkTopology"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/NetworkTopology.jsx",
-        "route": "/NetworkTopology",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "New",
     "canonicalKey": "new",
     "aliases": [],
@@ -6003,55 +5383,29 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:143",
+        "path": "frontend/src/App.jsx:121",
         "route": "leads/new",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:149",
+        "path": "frontend/src/App.jsx:127",
         "route": "properties/new",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:155",
+        "path": "frontend/src/App.jsx:133",
         "route": "transactions/new",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:166",
+        "path": "frontend/src/App.jsx:144",
         "route": "campaigns/new",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Nl Reporting",
-    "canonicalKey": "nl reporting",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/nl-reporting"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:636",
-        "route": "/api/ai/nl-reporting",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -6159,10 +5513,10 @@
     ]
   },
   {
-    "name": "Open Houses",
+    "name": "Open Houses List",
     "canonicalKey": "house open",
     "aliases": [
-      "Open Houses List"
+      "Open Houses"
     ],
     "kinds": [
       "page"
@@ -6181,7 +5535,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:168",
+        "path": "frontend/src/App.jsx:146",
         "route": "open-houses",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -6195,68 +5549,27 @@
     ]
   },
   {
-    "name": "Overview",
-    "canonicalKey": "overview",
+    "name": "Outreach",
+    "canonicalKey": "outreach",
     "aliases": [],
     "kinds": [
-      "api",
-      "navigation"
+      "api"
     ],
     "routes": [
-      "/api/analytics/overview",
-      "/overview",
-      "/stats/overview"
+      "/leads/:id/outreach"
     ],
     "sourceProjects": [
-      "AICommercialLeaseAnalyzer",
-      "kastle",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
-      "real-estate-property/coworking-space-manager",
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AICommercialLeaseAnalyzer",
-        "path": "frontend/src/components/Navbar.js:39",
-        "route": "",
-        "originApp": "real-estate-property/coworking-space-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:386",
-        "route": "/api/analytics/overview",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/dashboard.js:6",
-        "route": "/overview",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/leads.js:345",
-        "route": "/stats/overview",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/properties.js:479",
-        "route": "/stats/overview",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/transactions.js:327",
-        "route": "/stats/overview",
+        "path": "backend/src/routes/workflow.js:71",
+        "route": "/leads/:id/outreach",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -6284,15 +5597,41 @@
       {
         "kind": "api",
         "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:295",
+        "path": "backend/server.js:290",
         "route": "/api/auth/password",
         "originApp": "real-estate-property/coworking-space-manager"
       },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:142",
+        "path": "backend/src/routes/auth.js:93",
         "route": "/password",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Password Reset Notifier",
+    "canonicalKey": "notifier password reset",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "passwordResetNotifier"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/auth.js:109",
+        "route": "passwordResetNotifier",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -6432,7 +5771,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:184",
+        "path": "frontend/src/App.jsx:162",
         "route": "performance",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
@@ -6614,6 +5953,49 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/ai.js:3727",
         "route": "/pipeline-forecast",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Policy",
+    "canonicalKey": "policy",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/policy"
+    ],
+    "sourceProjects": [
+      "AIHOACommunityAssociationManager",
+      "AIHomeInteriorStagingRealEstate",
+      "AIPropertyValuationAgent"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "server/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "server/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPropertyValuationAgent",
+        "path": "server/governance/routerFactory.js:52",
+        "route": "/policy",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -6821,7 +6203,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:202",
+        "path": "frontend/src/App.jsx:172",
         "route": "/portal",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
@@ -7024,6 +6406,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/middleware/auth.js:11",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
@@ -7237,7 +6626,7 @@
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:11",
+        "path": "backend/src/routes/auth.js:112",
         "route": "prisma",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -7251,28 +6640,35 @@
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:144",
+        "path": "backend/src/routes/auth.js:136",
         "route": "prisma",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:170",
+        "path": "backend/src/routes/auth.js:53",
         "route": "prisma",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:198",
+        "path": "backend/src/routes/auth.js:76",
         "route": "prisma",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:68",
+        "path": "backend/src/routes/auth.js:85",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/auth.js:98",
         "route": "prisma",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -8577,6 +7973,111 @@
         "path": "backend/src/routes/users.js:83",
         "route": "prisma",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:106",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:110",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:115",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:21",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:35",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:40",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:55",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:59",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:64",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:68",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:72",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:77",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:81",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:92",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:97",
+        "route": "prisma",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
   },
@@ -8631,24 +8132,121 @@
     ]
   },
   {
-    "name": "Properties List",
-    "canonicalKey": "properties",
-    "aliases": [],
+    "name": "Properties",
+    "canonicalKey": "property",
+    "aliases": [
+      "Properties List",
+      "Property Detail"
+    ],
     "kinds": [
       "api",
       "page"
     ],
     "routes": [
+      "/:id/properties",
+      "/Properties",
+      "/api/properties",
+      "/properties",
       "/properties-list",
-      "/properties/PropertiesList"
+      "/properties/PropertiesList",
+      "/properties/PropertyDetail",
+      "properties"
     ],
     "sourceProjects": [
+      "AIHOACommunityAssociationManager",
+      "AIHomeInteriorStagingRealEstate",
+      "kastle",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
+      "real-estate-property/coworking-space-manager",
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "client/src/App.jsx:97",
+        "route": "/properties",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "client/src/components/Layout.jsx:10",
+        "route": "/properties",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "client/src/pages/Dashboard.jsx:18",
+        "route": "/properties",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "client/src/pages/Dashboard.jsx:7",
+        "route": "/properties",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHOACommunityAssociationManager",
+        "path": "client/src/pages/Properties.jsx",
+        "route": "/Properties",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/App.jsx:75",
+        "route": "properties",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/components/Layout.jsx:8",
+        "route": "/properties",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/Dashboard.jsx:6",
+        "route": "/properties",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:247",
+        "route": "/api/properties",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:252",
+        "route": "/api/properties",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/agents.js:238",
+        "route": "/:id/properties",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/App.jsx:126",
+        "route": "properties",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
@@ -8661,6 +8259,13 @@
         "sourceProject": "realEstateAgency",
         "path": "frontend/src/pages/properties/PropertiesList.jsx",
         "route": "/properties/PropertiesList",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/pages/properties/PropertyDetail.jsx",
+        "route": "/properties/PropertyDetail",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -8904,6 +8509,32 @@
     ]
   },
   {
+    "name": "Provider Transport",
+    "canonicalKey": "provider transport",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "providerTransport"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:91",
+        "route": "providerTransport",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "Publish",
     "canonicalKey": "publish",
     "aliases": [],
@@ -8925,6 +8556,32 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/socialPosts.js:116",
         "route": "/:id/publish",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Queue",
+    "canonicalKey": "queue",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/queue"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:80",
+        "route": "/queue",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -9014,6 +8671,73 @@
     ]
   },
   {
+    "name": "Readers",
+    "canonicalKey": "reader",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/readers"
+    ],
+    "sourceProjects": [
+      "kastle"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:311",
+        "route": "/api/readers",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:316",
+        "route": "/api/readers",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Ready",
+    "canonicalKey": "ready",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/health/ready"
+    ],
+    "sourceProjects": [
+      "kastle",
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:436",
+        "route": "/api/health/ready",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/index.js:40",
+        "route": "/api/health/ready",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "Recent",
     "canonicalKey": "recent",
     "aliases": [],
@@ -9075,6 +8799,32 @@
     ]
   },
   {
+    "name": "Recommendation",
+    "canonicalKey": "recommendation",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/runtime-ai/recommendation"
+    ],
+    "sourceProjects": [
+      "kastle"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:190",
+        "route": "/api/runtime-ai/recommendation",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "Register",
     "canonicalKey": "register",
     "aliases": [],
@@ -9084,7 +8834,6 @@
     ],
     "routes": [
       "/api/auth/register",
-      "/api/devices/register",
       "/auth/Register",
       "/register"
     ],
@@ -9094,7 +8843,7 @@
       "AIFloorPlanAnalyzer",
       "AIHomeInteriorStagingRealEstate",
       "AIPropertyValuationAgent",
-      "kastle",
+      "AISelfStorageFacilityManager",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
@@ -9112,21 +8861,28 @@
       {
         "kind": "api",
         "sourceProject": "AICoworkingSpaceManager",
-        "path": "backend/server.js:59",
+        "path": "backend/server.js:60",
         "route": "/api/auth/register",
         "originApp": "real-estate-property/coworking-space-manager"
       },
       {
         "kind": "api",
         "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:203",
+        "path": "backend/server.js:198",
         "route": "/api/auth/register",
         "originApp": "real-estate-property/coworking-space-manager"
       },
       {
         "kind": "api",
+        "sourceProject": "AISelfStorageFacilityManager",
+        "path": "server/routes/auth.js:8",
+        "route": "/register",
+        "originApp": "real-estate-property/coworking-space-manager"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
-        "path": "server/routes/auth.js:32",
+        "path": "server/routes/auth.js:33",
         "route": "/register",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -9139,29 +8895,15 @@
       },
       {
         "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/deviceAdapter.js:10",
-        "route": "/register",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:130",
-        "route": "/api/devices/register",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:9",
+        "path": "backend/src/routes/auth.js:40",
         "route": "/register",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:124",
+        "path": "frontend/src/App.jsx:102",
         "route": "/register",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -9225,32 +8967,6 @@
     ]
   },
   {
-    "name": "Rental Management",
-    "canonicalKey": "rental",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/rental-management"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:226",
-        "route": "/gap/rental-management",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Rental Price Optimizer",
     "canonicalKey": "optimizer price rental",
     "aliases": [],
@@ -9298,14 +9014,14 @@
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/auth.js:196",
+        "path": "backend/src/routes/auth.js:130",
         "route": "/reset-password",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:126",
+        "path": "frontend/src/App.jsx:104",
         "route": "/reset-password",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -9319,37 +9035,61 @@
     ]
   },
   {
-    "name": "Results",
-    "canonicalKey": "result",
+    "name": "Retry",
+    "canonicalKey": "retry",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/:id/results",
-      "/results"
+      "/operations/:id/retry"
     ],
     "sourceProjects": [
-      "AICoworkingSpaceManager",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
-      "real-estate-property/coworking-space-manager",
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AICoworkingSpaceManager",
-        "path": "backend/routes/aiCustom.js:321",
-        "route": "/results",
-        "originApp": "real-estate-property/coworking-space-manager"
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:96",
+        "route": "/operations/:id/retry",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Review",
+    "canonicalKey": "review",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/handoffs/:id/review",
+      "/outreach/:id/review"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:62",
+        "route": "/handoffs/:id/review",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "api",
         "sourceProject": "realEstateAgency",
-        "path": "backend/src/routes/savedSearches.js:115",
-        "route": "/:id/results",
+        "path": "backend/src/routes/workflow.js:75",
+        "route": "/outreach/:id/review",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -9506,14 +9246,14 @@
     ]
   },
   {
-    "name": "Rules",
-    "canonicalKey": "rule",
+    "name": "Rotate Key",
+    "canonicalKey": "key rotate",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/rules"
+      "/api/readers/:id/rotate-key"
     ],
     "sourceProjects": [
       "kastle"
@@ -9525,15 +9265,41 @@
       {
         "kind": "api",
         "sourceProject": "kastle",
-        "path": "backend/routes/customViews.js:152",
-        "route": "/rules",
+        "path": "backend/app.js:352",
+        "route": "/api/readers/:id/rotate-key",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Rules",
+    "canonicalKey": "rule",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/rules"
+    ],
+    "sourceProjects": [
+      "kastle"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:370",
+        "route": "/api/rules",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "api",
         "sourceProject": "kastle",
-        "path": "backend/routes/customViews.js:156",
-        "route": "/rules",
+        "path": "backend/app.js:375",
+        "route": "/api/rules",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -9559,7 +9325,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:212",
+        "path": "frontend/src/App.jsx:182",
         "route": "saved-searches",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -9568,58 +9334,6 @@
         "sourceProject": "realEstateAgency",
         "path": "frontend/src/pages/portal/SavedSearches.jsx",
         "route": "/portal/SavedSearches",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Scan",
-    "canonicalKey": "scan",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/scan"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/firmwareCVE.js:18",
-        "route": "/scan",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Schedule",
-    "canonicalKey": "schedule",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/firmware/schedule"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:319",
-        "route": "/api/firmware/schedule",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -9707,7 +9421,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:210",
+        "path": "frontend/src/App.jsx:180",
         "route": "search",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
@@ -9764,32 +9478,6 @@
     ]
   },
   {
-    "name": "Sensor Trigger",
-    "canonicalKey": "sensor trigger",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/webhooks/sensor-trigger"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:944",
-        "route": "/api/webhooks/sensor-trigger",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Settings",
     "canonicalKey": "setting",
     "aliases": [],
@@ -9810,7 +9498,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:188",
+        "path": "frontend/src/App.jsx:166",
         "route": "settings",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -9881,7 +9569,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:179",
+        "path": "frontend/src/App.jsx:157",
         "route": "showings",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -9924,110 +9612,6 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/documents.js:188",
         "route": "/pending/signatures",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Smart Scheduling",
-    "canonicalKey": "scheduling smart",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/smart-scheduling"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:754",
-        "route": "/api/ai/smart-scheduling",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Soc",
-    "canonicalKey": "soc",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/soc"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/App.jsx:156",
-        "route": "/soc",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Soc Copilot",
-    "canonicalKey": "copilot soc",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/soc-copilot"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:560",
-        "route": "/api/ai/soc-copilot",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Soc Dashboard",
-    "canonicalKey": "dashboard soc",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/SOCDashboard"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/pages/SOCDashboard.jsx",
-        "route": "/SOCDashboard",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -10114,7 +9698,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:169",
+        "path": "frontend/src/App.jsx:147",
         "route": "social-posts",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -10236,7 +9820,6 @@
       "AIHOACommunityAssociationManager",
       "AIHomeInteriorStagingRealEstate",
       "AIPropertyValuationAgent",
-      "kastle",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
@@ -10247,14 +9830,14 @@
       {
         "kind": "api",
         "sourceProject": "AICoworkingSpaceManager",
-        "path": "backend/server.js:958",
+        "path": "backend/server.js:959",
         "route": "/api/dashboard/stats",
         "originApp": "real-estate-property/coworking-space-manager"
       },
       {
         "kind": "api",
         "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:2643",
+        "path": "backend/server.js:2638",
         "route": "/api/dashboard/stats",
         "originApp": "real-estate-property/coworking-space-manager"
       },
@@ -10275,14 +9858,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPropertyValuationAgent",
-        "path": "server/index.js:74",
-        "route": "/api/dashboard/stats",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:48",
+        "path": "server/index.js:75",
         "route": "/api/dashboard/stats",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -10310,7 +9886,8 @@
       "api"
     ],
     "routes": [
-      "/api/simulator/status",
+      "/api/credentials/:id/status",
+      "/api/readers/:id/status",
       "/status"
     ],
     "sourceProjects": [
@@ -10331,8 +9908,15 @@
       {
         "kind": "api",
         "sourceProject": "kastle",
-        "path": "backend/server.js:926",
-        "route": "/api/simulator/status",
+        "path": "backend/app.js:293",
+        "route": "/api/credentials/:id/status",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:333",
+        "route": "/api/readers/:id/status",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -10388,32 +9972,6 @@
     ]
   },
   {
-    "name": "Summarize Incident",
-    "canonicalKey": "incident summarize",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/summarize-incident"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/socTriage.js:48",
-        "route": "/summarize-incident",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Summary",
     "canonicalKey": "summary",
     "aliases": [],
@@ -10436,7 +9994,7 @@
       {
         "kind": "api",
         "sourceProject": "AIHOACommunityAssociationManager",
-        "path": "server/index.js:158",
+        "path": "server/index.js:154",
         "route": "/api/dues/summary",
         "originApp": "real-estate-property/coworking-space-manager"
       },
@@ -10502,32 +10060,6 @@
     ]
   },
   {
-    "name": "Tailgating",
-    "canonicalKey": "tailgating",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/tailgating"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/identityAnalytics.js:9",
-        "route": "/tailgating",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
     "name": "Tasks",
     "canonicalKey": "task",
     "aliases": [
@@ -10559,7 +10091,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:180",
+        "path": "frontend/src/App.jsx:158",
         "route": "tasks",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -10568,32 +10100,6 @@
         "sourceProject": "realEstateAgency",
         "path": "frontend/src/pages/schedule/TasksList.jsx",
         "route": "/schedule/TasksList",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Teams List",
-    "canonicalKey": "teams",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/team/TeamsList"
-    ],
-    "sourceProjects": [
-      "realEstateAgency"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "realEstateAgency",
-        "path": "frontend/src/pages/team/TeamsList.jsx",
-        "route": "/team/TeamsList",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -10632,11 +10138,9 @@
       "api"
     ],
     "routes": [
-      "/:id/test",
-      "/test"
+      "/:id/test"
     ],
     "sourceProjects": [
-      "kastle",
       "realEstateAgency"
     ],
     "consolidatedFromApps": [
@@ -10645,94 +10149,9 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/deviceAdapter.js:40",
-        "route": "/test",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      },
-      {
-        "kind": "api",
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/integrations.js:204",
         "route": "/:id/test",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Threat Analyzer",
-    "canonicalKey": "analyzer threat",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/threat-analyzer"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:968",
-        "route": "/api/ai/threat-analyzer",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Threat Assessment",
-    "canonicalKey": "assessment threat",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/ai/threat-assessment"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:708",
-        "route": "/api/ai/threat-assessment",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Toggle",
-    "canonicalKey": "toggle",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/simulator/toggle"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:927",
-        "route": "/api/simulator/toggle",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -10759,32 +10178,6 @@
         "sourceProject": "realEstateAgency",
         "path": "backend/src/routes/savedSearches.js:180",
         "route": "/:id/toggle-alert",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Topology",
-    "canonicalKey": "topology",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/topology"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "kastle",
-        "path": "frontend/src/App.jsx:159",
-        "route": "/topology",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -10941,7 +10334,7 @@
       {
         "kind": "page",
         "sourceProject": "realEstateAgency",
-        "path": "frontend/src/App.jsx:154",
+        "path": "frontend/src/App.jsx:132",
         "route": "transactions",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
@@ -10950,32 +10343,6 @@
         "sourceProject": "realEstateAgency",
         "path": "frontend/src/pages/transactions/TransactionsList.jsx",
         "route": "/transactions/TransactionsList",
-        "originApp": "real-estate-property/home-interior-staging-real-estate"
-      }
-    ]
-  },
-  {
-    "name": "Translate",
-    "canonicalKey": "translate",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/translate"
-    ],
-    "sourceProjects": [
-      "kastle"
-    ],
-    "consolidatedFromApps": [
-      "real-estate-property/home-interior-staging-real-estate"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/routes/deviceAdapter.js:23",
-        "route": "/translate",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
@@ -11209,6 +10576,41 @@
     ]
   },
   {
+    "name": "Verify",
+    "canonicalKey": "verify",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/audit/verify",
+      "/audit/verify"
+    ],
+    "sourceProjects": [
+      "kastle",
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "kastle",
+        "path": "backend/app.js:242",
+        "route": "/api/audit/verify",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "realEstateAgency",
+        "path": "backend/src/routes/workflow.js:109",
+        "route": "/audit/verify",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "Virtual Staging",
     "canonicalKey": "staging virtual",
     "aliases": [],
@@ -11319,27 +10721,53 @@
     ]
   },
   {
-    "name": "Visitor Risk",
-    "canonicalKey": "risk visitor",
+    "name": "Workflow",
+    "canonicalKey": "workflow",
     "aliases": [],
     "kinds": [
-      "api"
+      "page"
     ],
     "routes": [
-      "/api/ai/visitor-risk"
+      "workflow"
     ],
     "sourceProjects": [
-      "kastle"
+      "realEstateAgency"
     ],
     "consolidatedFromApps": [
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "kastle",
-        "path": "backend/server.js:621",
-        "route": "/api/ai/visitor-risk",
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/App.jsx:167",
+        "route": "workflow",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
+    "name": "Workflow Operations",
+    "canonicalKey": "operation workflow",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/workflow/WorkflowOperations"
+    ],
+    "sourceProjects": [
+      "realEstateAgency"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "realEstateAgency",
+        "path": "frontend/src/pages/workflow/WorkflowOperations.jsx",
+        "route": "/workflow/WorkflowOperations",
         "originApp": "real-estate-property/home-interior-staging-real-estate"
       }
     ]
