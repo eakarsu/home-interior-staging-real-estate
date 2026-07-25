@@ -474,6 +474,32 @@
     ]
   },
   {
+    "name": "AI Listing Copy Generator",
+    "canonicalKey": "ai copy generator listing",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/listing-copy"
+    ],
+    "sourceProjects": [
+      "AIHomeInteriorStagingRealEstate"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/ListingCopyGenerator.jsx:1",
+        "route": "/ai/listing-copy",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "AI Recommend",
     "canonicalKey": "ai recommend",
     "aliases": [],
@@ -618,11 +644,13 @@
     "canonicalKey": "appointment planner",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/appointment-planner",
+      "/aiFormConfigs?tool=appointment-planner",
       "/appointment-planner",
       "ai/appointment-planner"
     ],
@@ -633,6 +661,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:143",
+        "route": "/aiFormConfigs?tool=appointment-planner",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -891,11 +926,13 @@
     "canonicalKey": "after before",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/before-after",
+      "/aiFormConfigs?tool=before-after",
       "/before-after",
       "ai/before-after",
       "before-after"
@@ -907,6 +944,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:69",
+        "route": "/aiFormConfigs?tool=before-after",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -963,11 +1007,13 @@
     "canonicalKey": "budget estimator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/budget-estimator",
+      "/aiFormConfigs?tool=budget-estimator",
       "/budget-estimator",
       "ai/budget-estimator"
     ],
@@ -978,6 +1024,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:37",
+        "route": "/aiFormConfigs?tool=budget-estimator",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -1183,11 +1236,13 @@
     "canonicalKey": "buyer persona targeting",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/buyer-persona-targeting",
+      "/aiFormConfigs?tool=buyer-persona-targeting",
       "/buyer-persona-targeting",
       "ai/buyer-persona-targeting"
     ],
@@ -1198,6 +1253,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:341",
+        "route": "/aiFormConfigs?tool=buyer-persona-targeting",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -1634,11 +1696,13 @@
     "canonicalKey": "checklist generator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/checklist-generator",
+      "/aiFormConfigs?tool=checklist-generator",
       "/checklist-generator",
       "ai/checklist-generator"
     ],
@@ -1649,6 +1713,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:88",
+        "route": "/aiFormConfigs?tool=checklist-generator",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -1777,11 +1848,13 @@
     "canonicalKey": "client proposal",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/client-proposal",
+      "/aiFormConfigs?tool=client-proposal",
       "/client-proposal",
       "ai/client-proposal"
     ],
@@ -1792,6 +1865,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:131",
+        "route": "/aiFormConfigs?tool=client-proposal",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -1894,11 +1974,13 @@
     "canonicalKey": "color palette",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/color-palette",
+      "/aiFormConfigs?tool=color-palette",
       "/color-palette",
       "/color-palettes",
       "ai/color-palette",
@@ -1911,6 +1993,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:13",
+        "route": "/aiFormConfigs?tool=color-palette",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -2055,11 +2144,13 @@
     "canonicalKey": "analysis competitor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/competitor-analysis",
+      "/aiFormConfigs?tool=competitor-analysis",
       "/competitor-analysis",
       "ai/competitor-analysis"
     ],
@@ -2070,6 +2161,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:330",
+        "route": "/aiFormConfigs?tool=competitor-analysis",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -2425,11 +2523,13 @@
     "canonicalKey": "appeal curb",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/curb-appeal",
+      "/aiFormConfigs?tool=curb-appeal",
       "/curb-appeal",
       "ai/curb-appeal"
     ],
@@ -2440,6 +2540,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:199",
+        "route": "/aiFormConfigs?tool=curb-appeal",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -2508,11 +2615,13 @@
     "canonicalKey": "decluttering guide",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/decluttering-guide",
+      "/aiFormConfigs?tool=decluttering-guide",
       "/decluttering-guide",
       "ai/decluttering-guide"
     ],
@@ -2523,6 +2632,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:232",
+        "route": "/aiFormConfigs?tool=decluttering-guide",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -3044,38 +3160,29 @@
     "canonicalKey": "furniture placement",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/furniture-placement",
-      "/api/ai/furniture-placement",
-      "/api/furniture-placements",
+      "/aiFormConfigs?tool=furniture-placement",
       "/furniture-placement",
       "ai/furniture-placement"
     ],
     "sourceProjects": [
-      "AIFloorPlanAnalyzer",
       "AIHomeInteriorStagingRealEstate"
     ],
     "consolidatedFromApps": [
-      "real-estate-property/coworking-space-manager",
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:2268",
-        "route": "/api/ai/furniture-placement",
-        "originApp": "real-estate-property/coworking-space-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFloorPlanAnalyzer",
-        "path": "backend/server.js:2320",
-        "route": "/api/furniture-placements",
-        "originApp": "real-estate-property/coworking-space-manager"
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:59",
+        "route": "/aiFormConfigs?tool=furniture-placement",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
       },
       {
         "kind": "api",
@@ -3112,9 +3219,11 @@
     "canonicalKey": "furniture plan",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai/furniture-planner?tool=furniture-plan",
       "/furniture-plan"
     ],
     "sourceProjects": [
@@ -3124,6 +3233,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/FurniturePlanner.jsx:83",
+        "route": "/ai/furniture-planner?tool=furniture-plan",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -3180,11 +3296,13 @@
     "canonicalKey": "furniture recommender",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/furniture-recommender",
+      "/aiFormConfigs?tool=furniture-recommender",
       "/furniture-recommender",
       "ai/furniture-recommender"
     ],
@@ -3195,6 +3313,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:166",
+        "route": "/aiFormConfigs?tool=furniture-recommender",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -4556,11 +4681,13 @@
     "canonicalKey": "design lighting",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/lighting-design",
+      "/aiFormConfigs?tool=lighting-design",
       "/lighting-design",
       "ai/lighting-design"
     ],
@@ -4571,6 +4698,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:210",
+        "route": "/aiFormConfigs?tool=lighting-design",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -4775,11 +4909,13 @@
     "canonicalKey": "generator listing",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/listing-generator",
+      "/aiFormConfigs?tool=listing-generator",
       "/listing-generator",
       "ai/listing-generator"
     ],
@@ -4790,6 +4926,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:23",
+        "route": "/aiFormConfigs?tool=listing-generator",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -4900,11 +5043,13 @@
     "canonicalKey": "analysis market",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/market-analysis",
+      "/aiFormConfigs?tool=market-analysis",
       "/market-analysis",
       "ai/market-analysis"
     ],
@@ -4916,6 +5061,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:79",
+        "route": "/aiFormConfigs?tool=market-analysis",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -5315,11 +5467,13 @@
     "canonicalKey": "neighborhood strategy",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/neighborhood-strategy",
+      "/aiFormConfigs?tool=neighborhood-strategy",
       "/neighborhood-strategy",
       "ai/neighborhood-strategy"
     ],
@@ -5330,6 +5484,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:276",
+        "route": "/aiFormConfigs?tool=neighborhood-strategy",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -5441,11 +5602,13 @@
     "canonicalKey": "house open optimizer",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/open-house-optimizer",
+      "/aiFormConfigs?tool=open-house-optimizer",
       "/open-house-optimizer",
       "ai/open-house-optimizer"
     ],
@@ -5456,6 +5619,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:299",
+        "route": "/aiFormConfigs?tool=open-house-optimizer",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -5834,11 +6004,13 @@
     "canonicalKey": "photo staging",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/photo-staging",
+      "/aiFormConfigs?tool=photo-staging",
       "/photo-staging",
       "ai/photo-staging"
     ],
@@ -5849,6 +6021,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:243",
+        "route": "/aiFormConfigs?tool=photo-staging",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -6344,11 +6523,13 @@
     "canonicalKey": "calculator pricing",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/pricing-calculator",
+      "/aiFormConfigs?tool=pricing-calculator",
       "/pricing-calculator",
       "ai/pricing-calculator"
     ],
@@ -6359,6 +6540,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:154",
+        "route": "/aiFormConfigs?tool=pricing-calculator",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -8086,11 +8274,13 @@
     "canonicalKey": "planner project",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/project-planner",
+      "/aiFormConfigs?tool=project-planner",
       "/project-planner",
       "ai/project-planner"
     ],
@@ -8101,6 +8291,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:287",
+        "route": "/aiFormConfigs?tool=project-planner",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -8275,11 +8472,13 @@
     "canonicalKey": "analyzer property",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/property-analyzer",
+      "/aiFormConfigs?tool=property-analyzer",
       "/property-analyzer",
       "ai/property-analyzer"
     ],
@@ -8290,6 +8489,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:107",
+        "route": "/aiFormConfigs?tool=property-analyzer",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -8921,11 +9127,13 @@
     "canonicalKey": "advisor renovation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/renovation-advisor",
+      "/aiFormConfigs?tool=renovation-advisor",
       "/renovation-advisor",
       "ai/renovation-advisor"
     ],
@@ -8936,6 +9144,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:254",
+        "route": "/aiFormConfigs?tool=renovation-advisor",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -9099,11 +9314,13 @@
     "canonicalKey": "calculator roi",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/roi-calculator",
+      "/aiFormConfigs?tool=roi-calculator",
       "/roi-calculator",
       "ai/roi-calculator"
     ],
@@ -9114,6 +9331,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:188",
+        "route": "/aiFormConfigs?tool=roi-calculator",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -9200,11 +9424,13 @@
     "canonicalKey": "optimizer room",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/room-optimizer",
+      "/aiFormConfigs?tool=room-optimizer",
       "/room-optimizer",
       "ai/room-optimizer"
     ],
@@ -9215,6 +9441,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:120",
+        "route": "/aiFormConfigs?tool=room-optimizer",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -9432,11 +9665,13 @@
     "canonicalKey": "seasonal staging",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/seasonal-staging",
+      "/aiFormConfigs?tool=seasonal-staging",
       "/seasonal-staging",
       "ai/seasonal-staging"
     ],
@@ -9447,6 +9682,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:221",
+        "route": "/aiFormConfigs?tool=seasonal-staging",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -9621,11 +9863,13 @@
     "canonicalKey": "media social",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/social-media",
+      "/aiFormConfigs?tool=social-media",
       "/social-media",
       "ai/social-media"
     ],
@@ -9636,6 +9880,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:310",
+        "route": "/aiFormConfigs?tool=social-media",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -9753,15 +10004,43 @@
     ]
   },
   {
+    "name": "Staging Roi Simulator",
+    "canonicalKey": "roi simulator staging",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/roi-simulator"
+    ],
+    "sourceProjects": [
+      "AIHomeInteriorStagingRealEstate"
+    ],
+    "consolidatedFromApps": [
+      "real-estate-property/home-interior-staging-real-estate"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/ROISimulator.jsx:1",
+        "route": "/ai/roi-simulator",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      }
+    ]
+  },
+  {
     "name": "Staging Suggestions",
     "canonicalKey": "staging suggestion",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/staging-suggestions",
+      "/aiFormConfigs?tool=staging-suggestions",
       "/staging-suggestions",
       "ai/staging-suggestions"
     ],
@@ -9772,6 +10051,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:2",
+        "route": "/aiFormConfigs?tool=staging-suggestions",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -9926,11 +10212,13 @@
     "canonicalKey": "recommender style",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/style-recommender",
+      "/aiFormConfigs?tool=style-recommender",
       "/style-recommender",
       "ai/style-recommender"
     ],
@@ -9941,6 +10229,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:48",
+        "route": "/aiFormConfigs?tool=style-recommender",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -10352,11 +10647,13 @@
     "canonicalKey": "forecaster trend",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/trend-forecaster",
+      "/aiFormConfigs?tool=trend-forecaster",
       "/trend-forecaster",
       "ai/trend-forecaster"
     ],
@@ -10367,6 +10664,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:321",
+        "route": "/aiFormConfigs?tool=trend-forecaster",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -10480,11 +10784,13 @@
     "canonicalKey": "impact valuation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/valuation-impact",
+      "/aiFormConfigs?tool=valuation-impact",
       "/valuation-impact",
       "ai/valuation-impact"
     ],
@@ -10495,6 +10801,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:265",
+        "route": "/aiFormConfigs?tool=valuation-impact",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -10530,11 +10843,13 @@
     "canonicalKey": "matcher vendor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/vendor-matcher",
+      "/aiFormConfigs?tool=vendor-matcher",
       "/vendor-matcher",
       "ai/vendor-matcher"
     ],
@@ -10545,6 +10860,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:177",
+        "route": "/aiFormConfigs?tool=vendor-matcher",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",
@@ -10615,11 +10937,13 @@
     "canonicalKey": "staging virtual",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ai/virtual-staging",
+      "/aiFormConfigs?tool=virtual-staging",
       "/virtual-staging",
       "ai/virtual-staging"
     ],
@@ -10631,6 +10955,13 @@
       "real-estate-property/home-interior-staging-real-estate"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIHomeInteriorStagingRealEstate",
+        "path": "client/src/pages/aiFormConfigs.js:98",
+        "route": "/aiFormConfigs?tool=virtual-staging",
+        "originApp": "real-estate-property/home-interior-staging-real-estate"
+      },
       {
         "kind": "api",
         "sourceProject": "AIHomeInteriorStagingRealEstate",

@@ -11,12 +11,12 @@
     "kastle",
     "realEstateAgency"
   ],
-  "featureCount": 247,
-  "candidateFeatureCount": 302,
+  "featureCount": 249,
+  "candidateFeatureCount": 304,
   "eliminatedSimilarFeatures": 55,
-  "evidenceCount": 815,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "evidenceCount": 848,
+  "aiPageCount": 35,
+  "sourceAIPageCount": 35,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 118,
-  "featureVisibilityMode": "source-backed-fallback"
+  "visibleFeatureCount": 35,
+  "featureVisibilityMode": "seeded-or-ai"
 }
